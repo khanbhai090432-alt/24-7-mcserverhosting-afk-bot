@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "djevent47.mcsh.gg",
+    "ip": "spukenmc.mcsh.gg",
     "port": 25565,
-    "version": "1.21.11",
+    "version": "1.26.4",
     "try-creative": false
   },
   "position": {
